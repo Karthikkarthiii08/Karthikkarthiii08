@@ -69,7 +69,7 @@ Built a full-stack food delivery application that allows customers to explore re
 ## 🎓 Education
 
 **BMS Institute of Technology and Management** | *2023 - 2026*  
-BE in Computer Science | CGPA: 8.59  
+BE in Computer Science | CGPA: 8.62  
 **Coursework:** DBMS, Operating Systems, Networks, Data Structures and Algorithms
 
 **Sri Jayachamarajendra Govt Polytechnic** | *2020 - 2023*  
