@@ -95,7 +95,9 @@ Diploma in Civil | CGPA: 8.26
 
 ## 📫 Let's Connect!
 
-💼 Open to Full-Time Job Opportunities | 🚀 Actively Seeking Entry-Level Software Developer Roles | 🤝 Open to Collaborations | 🌟 Let's Build Something Amazing Together!
+💼 Open to Full-Time Opportunities in Software Development | 🚀 Seeking Entry-Level Roles | 🤝 Interested in Professional Collaborations and Networking.
+
+Feel free to connect with me to discuss opportunities, share ideas, or collaborate on exciting projects!
 
 <div align="center">
 
