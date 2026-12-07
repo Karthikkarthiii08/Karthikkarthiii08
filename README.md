@@ -11,7 +11,7 @@
 
 ## 🚀 About Me
 
-I'm a Computer Science student passionate about building secure, scalable applications with cutting-edge technologies. Currently pursuing my BE at BMS Institute of Technology and Management, I specialize in full-stack development with a focus on cryptography, AI integration, and modern web technologies.
+I am a Computer Science Engineering graduate from BMS Institute of Technology and Management, passionate about building secure, scalable, and innovative applications. I specialize in full-stack development, with a strong interest in cryptography, AI integration, and modern web technologies. I enjoy solving real-world problems through technology and continuously expanding my skills to develop efficient and user-friendly software solutions.
 
 ## 💻 Technical Skills
 
