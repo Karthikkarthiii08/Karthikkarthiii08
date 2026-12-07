@@ -36,28 +36,28 @@ I am a Computer Science Engineering graduate from BMS Institute of Technology an
 
 ## 🔥 Featured Projects
 
-### 🔐 Zero-Knowledge Token-less Auth System
-**Next-Gen Privacy-Preserving Authentication**
+### 🛡️ Phish Guard AI
+**AI-Powered Phishing & Spam Detection System**
 
-Built a revolutionary authentication system that eliminates raw password storage using **Groth16 ZKPs** and **WebAuthn**.
+Developed a web-based security application that detects suspicious emails, phishing messages, and potentially malicious URLs using intelligent detection techniques.
 
-- 🛡️ Implemented client-side zero-knowledge proof generation with public-key verification
-- ⚡ Achieved <500ms proof generation and <100ms verification with scalable architecture
-- 🔒 Developed provable-session protocol preventing MITM and replay attacks
-- 🌐 **Tech Stack:** React, Node.js, PostgreSQL (Neon DB), SnarkJS, WebAuthn, Web Crypto API
+- 🔍 Implemented phishing and spam detection using heuristic-based analysis and machine learning concepts
+- 🚨 Developed a threat detection system to identify suspicious links, malicious URLs, and potentially harmful messages
+- 📊 Created an interactive threat analysis dashboard with risk indicators and detection insights
+- ⚡ Designed a browser-based solution with fast, client-side analysis and no dependency on external APIs
+- 🌐 **Tech Stack:** React.js, TypeScript, Vite, JavaScript, Machine Learning Concepts, HTML, CSS
 
-### ✈️ Smart Travel Planner
-**AI-Driven Personalized Itinerary System**
+### 🍔 MealMate – Food Delivery Web Application
+**Full-Stack Online Food Ordering Platform**
 
+Built a full-stack food delivery application that allows customers to explore restaurants, browse menus, add items to their cart, and complete online orders.
 
-Intelligent travel assistant that automates itinerary creation using AI, tailored to user preferences and constraints.
-
-- 🤖 Built AI-powered travel assistant with **OpenAI** for personalized itinerary generation
-- 👥 Implemented collaborative trip-planning with real-time sync and shared notes
-- 💬 Created chat-based assistant for dynamic route suggestions and travel tips
-- 💰 Integrated smart budget tracking with cost estimation and cheaper alternatives
-- 🌐 **Tech Stack:** React.js, Next.js, TypeScript, Tailwind CSS, Convex, Clerk, OpenAI, AWS (S3, Athena)
-
+- 👤 Implemented customer registration, login, and authentication functionality
+- 🍽️ Developed restaurant and menu management features for administrators
+- 🛒 Created an interactive shopping cart with dynamic item and price calculations
+- 💳 Integrated Razorpay test-mode payment functionality for secure checkout testing
+- 🗄️ Designed and managed database models for restaurants, menu items, and customer orders
+- 🌐 **Tech Stack:** Python, Django, HTML, CSS, JavaScript, SQLite, Razorpay
 ## 📊 GitHub Stats
 
 ![Karthik's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Karthikkarthiii08&show_icons=true&theme=radical)
